@@ -72,8 +72,10 @@ every change.
   Notebook and only attracts irrelevant security alerts.
 
 - **Discoverability files.** Update `meta-tags.html` when the title,
-  description, or social card changes, and `llms.txt` / `llms-full.txt` (and
-  their `.well-known/` mirrors) when the content changes significantly.
+  description, or social card changes. Keep `llms-full.txt` in sync with the
+  deck's content in the same change, without asking: add, rewrite, or remove
+  its claims whenever a slide's claims change. Update `llms.txt` when the
+  topics change. Each `.well-known/` mirror stays identical to its root file.
 
 ## Learn from mistakes
 
