@@ -10,7 +10,7 @@ project:
     - llms-full.txt
     - .well-known/llms.txt
     - .well-known/llms-full.txt
-    - media/social-media-card.webp
+    - media/social-media-card.png
     - media/my-journey.webp
     - media/know-your-why.webp
     - media/why-i-can-help.webp
