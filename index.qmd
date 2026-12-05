@@ -33,7 +33,7 @@ author-meta: "Indrajeet Patil"
 date-meta: "2025-12-05"
 lang: "en"
 dir: "ltr"
-image: "media/social-media-card.webp"
+image: "media/social-media-card.png"
 image-alt: "Illustration of an academic graduate stepping toward an industry professional carrying a briefcase"
 canonical-url: "https://www.indrapatil.com/academia-to-industry/"
 jupyter: python3
@@ -50,7 +50,7 @@ jupyter: python3
 :::
 
 ::: {.cover-visual}
-![](media/social-media-card.webp){.cover-art width="350" fig-alt="Illustration of an academic graduate stepping toward an industry professional carrying a briefcase"}
+![](media/social-media-card.png){.cover-art width="350" fig-alt="Illustration of an academic graduate stepping toward an industry professional carrying a briefcase"}
 :::
 
 ::: {.cover-meta}
