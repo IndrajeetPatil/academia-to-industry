@@ -1,6 +1,6 @@
 # From Academia to Industry
 
-[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/academia-to-industry/actions/workflows/build-presentation.yaml/badge.svg)](https://github.com/IndrajeetPatil/academia-to-industry/actions/workflows/build-presentation.yaml)
+[![Build and Deploy Presentation](https://github.com/IndrajeetPatil/academia-to-industry/actions/workflows/build-presentation-python.yaml/badge.svg)](https://github.com/IndrajeetPatil/academia-to-industry/actions/workflows/build-presentation-python.yaml)
 
 **A Practical Guide for Making the Transition**
 
